@@ -201,3 +201,4 @@
 2026-12-22T00:33:01Z — backfill 2026-12-11~12-22 (10 days, 150 articles, ids 2736-2885) inserted in date order from project docs briefings/*.md after v2 pushes failed (403). 12-13·14·15·18·20·22 restored verbatim; 12-16·17 analysis verbatim + summaries rewritten from article pages; 12-11·12-21 summaries and analysis rewritten from article pages. 12-12·12-19 never ran. Manual chat session, cloud push.
 2026-12-23T00:02:48Z — 2026-12-23 briefing: 15 articles (ids 2886-2900), 2556 chars, v3 cloud push
 2026-12-23T23:11:44Z — 2026-12-24 briefing: 15 articles (ids 2901-2915), 2547 chars, v3 cloud push
+2026-12-24T23:18:24Z — 2026-12-25 briefing: 15 articles (ids 2916-2930), 2561 chars, v3 cloud push
