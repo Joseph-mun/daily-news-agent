@@ -204,3 +204,4 @@
 2026-12-24T23:18:24Z — 2026-12-25 briefing: 15 articles (ids 2916-2930), 2561 chars, v3 cloud push
 2026-12-25T23:19:38Z — 2026-12-26 briefing: 15 articles (ids 2931-2945), 2723 chars, v3 cloud push
 2026-12-26T23:25:07Z — 2026-12-27 briefing: 14 articles (ids 2946-2959), 2594 chars, v3 cloud push
+2026-12-27T23:10:29Z — 2026-12-28 briefing: 15 articles (ids 2960-2974), 2597 chars, v3 cloud push
